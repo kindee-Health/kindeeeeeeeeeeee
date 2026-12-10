@@ -1,0 +1,15 @@
+MIT APP INVENTOR — บล็อกที่ต้องต่อ
+
+Designer:
+- Screen1
+- WebViewer1 (User Interface > WebViewer)
+- WebViewer1.Width = Fill parent
+- WebViewer1.Height = Fill parent
+- WebViewer1.HomeUrl = https://YOUR-USERNAME.github.io/kindee-meesum/
+
+Blocks:
+when Screen1.Initialize
+    call WebViewer1.GoToUrl
+        url = "https://YOUR-USERNAME.github.io/kindee-meesum/"
+
+เปลี่ยน YOUR-USERNAME เป็นชื่อบัญชี GitHub ของคุณ

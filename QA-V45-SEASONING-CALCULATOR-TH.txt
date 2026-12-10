@@ -1,0 +1,1 @@
+ตรวจโครงสร้าง HTML/JS ด้วยการตรวจ syntax เบื้องต้น; ตรวจ ZIP integrity หลังสร้าง. ควรทดสอบการกด checkbox, +/- และการบันทึกใน browser จริงก่อน deploy.

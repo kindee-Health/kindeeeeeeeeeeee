@@ -1,0 +1,8 @@
+ผลตรวจโมดูลความรู้สุขภาพ 3 อ. 2 ส.
+- health panels: ผ่าน
+- source references: ผ่าน
+- video admin rendering: ผ่าน
+- menu source untouched: ผ่าน
+- admin section retained: ผ่าน
+- JavaScript syntax: ผ่าน (node --check)
+- หมายเหตุ: เป็นการตรวจเชิงสถิต ยังไม่ใช่การทดสอบบนอุปกรณ์จริง

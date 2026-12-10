@@ -1,0 +1,8 @@
+บันทึกตรวจสอบ V16 PDF63
+- เมนูใน menus.js: 63 รายการ
+- ภาพอาหาร JPG ใน images/food-pdf: 63 ไฟล์
+- ช่วงชื่อภาพ: recipe-001.jpg ถึง recipe-063.jpg
+- ภาพแยกไฟล์ ไม่ใช่คอลลาจ
+- Service worker cache: kindee-meesum-v16-pdf63-v1
+- คงหน้า home, fortune, search, favorites, health และ admin จาก V16
+ข้อควรตรวจทาน: PDF หน้า 54–62 เป็นภาพสแกนและมีข้อความบางจุดที่ OCR อ่านไม่ชัด; รายละเอียดสูตรของหน้านี้ควรตรวจทานกับภาพต้นฉบับก่อนเผยแพร่
